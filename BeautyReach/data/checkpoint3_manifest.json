@@ -1,0 +1,14 @@
+{
+  "snapshot_utc": "2026-12-06T10:32:24+00:00",
+  "source": "clean_d7.parquet, cleaning version eda_2026_12_01",
+  "source_sha256": "ebd5b021f854653f8b1ade30373dffed54ccbafc85e5f4a4d76633876ad68379",
+  "sample_sha256": "2714ff46e604869d80911bffaa32cabdbdfcd4f8b976e8a3c8f893fc922049c7",
+  "rows": 37086,
+  "features": "Earliest retained snapshot per video; never guaranteed pre-publication.",
+  "cleaning": "Current metadata-based automatic cleaning; post-publication selection is a limitation.",
+  "validation_start_utc": "2026-11-19T00:00:00Z",
+  "validation_end_utc": "2026-11-21T00:00:00Z",
+  "test_start_utc": "2026-11-28T00:00:00Z",
+  "protocol": "Cutoffs fixed from date/coverage counts before model scores. New channels only for validation and test.",
+  "audit": "50 randomly sampled new-cohort records, seed 127; assistant metadata review only; no labels used to alter selection."
+}
