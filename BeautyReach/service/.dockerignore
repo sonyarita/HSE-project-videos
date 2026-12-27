@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!app/
+!model/
+!tests/
+!alembic.ini
+!migrations/
+**/__pycache__/
+**/.pytest_cache/
+**/.env
